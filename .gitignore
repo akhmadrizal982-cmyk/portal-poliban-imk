@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+/portal-web/vendor/
+/portal-web/node_modules/
+/portal-web/public/build/
+/portal-web/public/storage
+/portal-web/storage/*.key
+/portal-web/storage/logs/*.log
+/portal-web/database/*.sqlite
+Thumbs.db
+.DS_Store
